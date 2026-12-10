@@ -84,7 +84,9 @@
           <img src="images/factory-team.jpg" alt="Location" class="site-img site-img--content">
         </div>
 
-        <form id="contact-form" class="contact-form" action="https://formspree.io/f/mjgzgzrd" method="POST">
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="27115972-2310-4987-995c-a3353e617df9">
+          <input type="hidden" name="subject" value="New Inquiry from Shenying Packing Website">
           <h3 style="color:var(--color-primary);margin-bottom:1rem;">Send Us a Message</h3>
           <div class="form-group">
             <label for="name">Your Name *</label>
@@ -116,7 +118,7 @@
             <textarea id="message" name="message" required placeholder="Please describe your packaging requirements, quantity, dimensions, etc."></textarea>
           </div>
           <button type="submit" class="btn btn-primary">Submit Inquiry</button>
-          <p class="form-note">* This is a static demo form. Connect to your email service or backend to receive submissions.</p>
+          <p class="form-note">* We typically respond to all inquiries within 24 hours.</p>
         </form>
       </div>
     </section>
