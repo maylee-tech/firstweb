@@ -47,18 +47,6 @@
     }
   });
 
-  // Contact form - static demo (no backend)
-  const contactForm = document.querySelector("#contact-form");
-  if (contactForm) {
-    contactForm.addEventListener("submit", function (e) {
-      e.preventDefault();
-      alert(
-        "Thank you for your message! This is a static demo form. Please connect a backend or use the email address on this page to receive inquiries."
-      );
-      contactForm.reset();
-    });
-  }
-
   // Smooth scroll for anchor links on same page
   document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
     anchor.addEventListener("click", function (e) {
